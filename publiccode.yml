@@ -1,0 +1,54 @@
+publiccodeYmlVersion: "0.8"
+name: Generic Build Package GitHub Action
+url: https://github.com/minvws/action-generic-build-package
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Generic Build Package GitHub Action
+    shortDescription: >-
+      GitHub Action that creates a source package of an application and
+      uploads it as a workflow artifact.
+    longDescription: |
+      Generic Build Package is a reusable GitHub Action that creates a source
+      build package for an application when a release tag is pushed. It
+      collects the selected files and directories from a working directory
+      into a .tar.gz archive, adds an automatically generated version.json
+      with the release version and git reference, and uploads the archive as a
+      CI artifact named after the package and the tag version.
+    documentation: https://github.com/minvws/action-generic-build-package#readme
+    features:
+      - Creates a .tar.gz source package from selected paths
+      - Adds a version.json with release version and git reference
+      - Configurable working directory and version.json location
+      - Optional checkout of the repository
+      - Uploads the package as a workflow artifact
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
